@@ -1,0 +1,1948 @@
+[
+  {
+    "id": 1,
+    "name": "101 Corvette Paint & Body Shop",
+    "category": "Services",
+    "description": "",
+    "address": "101 S College St, Macomb, IL 61455",
+    "phone": "(309) 833-1042",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "101-corvette-paint-and-body-shop"
+  },
+  {
+    "id": 2,
+    "name": "309 Marketplace",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "129 N Randolph St, Macomb, IL 61455",
+    "phone": "",
+    "website": "https://309marketplace.com/",
+    "hours": "Mon–Sat 10AM-8PM, Sun 12-5PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "309-marketplace"
+  },
+  {
+    "id": 3,
+    "name": "A Kut Above",
+    "category": "Services",
+    "description": "",
+    "address": "114 W Jackson St #2109, Macomb, IL 61455",
+    "phone": "(309) 837-4906",
+    "website": "",
+    "hours": "Mon–Sat 7:30AM-8PM, Sun 9AM-7PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "a-kut-above"
+  },
+  {
+    "id": 4,
+    "name": "Ace’s Detail Shop",
+    "category": "Services",
+    "description": "",
+    "address": "539 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 333-9781",
+    "website": "",
+    "hours": "Mon 10:30AM-6PM, Tue–Fri 10AM-6PM, Sat 9AM-6PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=100090817252461",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "aces-detail-shop"
+  },
+  {
+    "id": 5,
+    "name": "All About Pieces",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "124 S Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 259-9489",
+    "website": "https://www.allaboutpieces.com/",
+    "hours": "Mon–Tue Closed, Wed–Fri 11AM-5PM, Sat 10AM-4PM, Sun 10AM-2PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "all-about-pieces"
+  },
+  {
+    "id": 6,
+    "name": "Allegra Marketing Print Mail",
+    "category": "Services",
+    "description": "",
+    "address": "1120 E Jackson, Macomb, IL 61455",
+    "phone": "(309) 833-5250",
+    "website": "https://www.allegramarketingprint.com/locations/macomb-il/",
+    "hours": "Mon–Sat 8AM-10PM, Sun 12-8PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "allegra-marketing-print-mail"
+  },
+  {
+    "id": 7,
+    "name": "American Legion",
+    "category": "Services",
+    "description": "",
+    "address": "221 E Washington St, Macomb, IL 61455",
+    "phone": "(309) 833-2951",
+    "website": "https://www.legion.org/",
+    "hours": "Mon–Fri 7AM-5PM, Sat–Sun 8AM-2PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "american-legion"
+  },
+  {
+    "id": 8,
+    "name": "Assumptions",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "101 S Side Square, Macomb, IL 61455",
+    "phone": "(309) 833-1979",
+    "website": "http://www.assumptionsbooks.com/",
+    "hours": "Mon Closed, Tue–Sat 10AM-4PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "assumptions"
+  },
+  {
+    "id": 9,
+    "name": "Barbershop",
+    "category": "Services",
+    "description": "",
+    "address": "110 W Carroll St, Macomb, IL 61455",
+    "phone": "(309) 833-3877",
+    "website": "",
+    "hours": "Mon Closed, Tue–Fri 9AM-5PM, Sat 9AM-1PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "barbershop"
+  },
+  {
+    "id": 10,
+    "name": "Battlegrounds LGS, LLC",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "726 E Jackson, Macomb, IL 61455",
+    "phone": "(309) 421-0373",
+    "website": "https://battlegrounds-lgs.square.site",
+    "hours": "Mon Closed, Tue–Sun 11AM-7PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "battlegrounds-lgs-llc"
+  },
+  {
+    "id": 11,
+    "name": "Billy's Furniture",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "1401 E Jackson #9, Macomb, IL 61455",
+    "phone": "(309) 421-0776",
+    "website": "",
+    "hours": "Mon–Sat 10AM-6PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/BillysMacomb/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "billys-furniture"
+  },
+  {
+    "id": 12,
+    "name": "Bold Brew House Co",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "314 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 421-0283",
+    "website": "https://bold-brew-house-co533.square.site/",
+    "hours": "Mon 11AM-9:30PM, Tue Closed, Wed–Sun 11AM-9:30PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "bold-brew-house-co"
+  },
+  {
+    "id": 13,
+    "name": "Cady's",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "210 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 833-3474",
+    "website": "",
+    "hours": "Mon 12-5PM, Tue 9AM-5PM, Wed 11AM-6PM, Thu 9AM-9PM, Fri 11AM-7PM, Sat 9AM-7PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "cadys"
+  },
+  {
+    "id": 14,
+    "name": "CBPB Popcorn Shop",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "528 W Jackson St, Macomb, IL 61455",
+    "phone": "",
+    "website": "",
+    "hours": "Mon Closed, Tue–Sat 11AM-7PM, Sun 12AM-6PM",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/CBPBPopcornshop/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "cbpb-popcorn-shop"
+  },
+  {
+    "id": 15,
+    "name": "Chick's on the Square",
+    "category": "Restaurants & Food",
+    "description": "No-frills bar & grill known for its fried chicken strips, plus pizza, burgers & fruity cocktails.",
+    "address": "103 S Side Square, Macomb, IL 61455",
+    "phone": "(309) 837-5477",
+    "website": "http://www.chicksonthesquare.com/",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "chicks-on-the-square"
+  },
+  {
+    "id": 16,
+    "name": "Christopher James",
+    "category": "Services",
+    "description": "",
+    "address": "141 S Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 259-9549",
+    "website": "http://manbehindthechair.booksy.com/a/",
+    "hours": "Mon–Fri 8-11AM, 12-4:30PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "christopher-james"
+  },
+  {
+    "id": 17,
+    "name": "CMK Jewelers",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "35 East Side Square, Macomb, IL 61455",
+    "phone": "(309) 837-2573",
+    "website": "",
+    "hours": "Mon–Fri 10AM-5PM, Sat 10AM-2PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/CMK-Jewelers-and-Repair-186478732207050/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "cmk-jewelers"
+  },
+  {
+    "id": 18,
+    "name": "Copy Pack Post",
+    "category": "Services",
+    "description": "",
+    "address": "34 West Side Square, Macomb, IL 61455",
+    "phone": "(309) 836-7447",
+    "website": "",
+    "hours": "Mon–Fri 9AM-5PM, Sat 10AM-1PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/copypackpostmacomb",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "copy-pack-post"
+  },
+  {
+    "id": 19,
+    "name": "Dad's Place",
+    "category": "Services",
+    "description": "",
+    "address": "833 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 833-4912",
+    "website": "",
+    "hours": "Mon–Thu 10AM-12AM, Fri–Sat 10AM-1AM, Sun 12-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "dads-place"
+  },
+  {
+    "name": "Digger's College City Bowl",
+    "category": "Entertainment & Events",
+    "description": "12-lane bowling center featuring a snack counter, arcade games, lounge, pool table, and video gaming — a Macomb staple for fun of all kinds.",
+    "address": "123 E Adams St, Macomb, IL 61455",
+    "phone": "(309) 837-1252",
+    "website": "https://diggersbowling.com",
+    "hours": "Hours vary by season — check Facebook for current schedule",
+    "chain": false,
+    "community_member": true,
+    "maps_url": "",
+    "slug": "diggers-college-city-bowl",
+    "social": {
+      "facebook": "https://www.facebook.com/DiggersCollegeCityBowl/",
+      "instagram": ""
+    },
+    "id": 20
+  },
+  {
+    "id": 21,
+    "name": "Discount Furniture & Bedding",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "605 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-2100",
+    "website": "",
+    "hours": "Mon–Sat 10AM-5PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "discount-furniture-and-bedding"
+  },
+  {
+    "id": 22,
+    "name": "Eastchase Village",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "1690 E Jackson A, Macomb, IL 61455",
+    "phone": "(309) 837-2625",
+    "website": "",
+    "hours": "Mon–Sat 10AM-5PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "eastchase-village"
+  },
+  {
+    "id": 23,
+    "name": "Engraving By Lin",
+    "category": "Services",
+    "description": "",
+    "address": "33 East Side Square, Macomb, IL 61455",
+    "phone": "(309) 837-7782",
+    "website": "",
+    "hours": "Mon Closed, Tue–Fri 10AM-3PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "engraving-by-lin"
+  },
+  {
+    "id": 24,
+    "name": "Eras Vintage",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "127 W Calhoun St, Macomb, IL 61455",
+    "phone": "(309) 255-4329",
+    "website": "",
+    "hours": "Mon–Fri 9AM-5PM, Sat 10AM-3PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/erasvintage.shop/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "eras-vintage"
+  },
+  {
+    "id": 25,
+    "name": "Farm King",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "1620 E Jackson, Macomb, IL 61455",
+    "phone": "(309) 833-5508",
+    "website": "http://www.farmking.com/",
+    "hours": "Mon–Fri 8AM-8PM, Sat 8AM-7PM, Sun 9AM-6PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "farm-king"
+  },
+  {
+    "name": "FitCoaching with Heidi",
+    "category": "Health & Wellness",
+    "description": "Body transformations for women through weekly health coaching calls and individualized fitness and nutrition plans. Specializing in reducing body fat while maintaining or gaining muscle.",
+    "address": "320 E Calhoun, Macomb, IL 61455",
+    "phone": "(256) 529-2035",
+    "website": "https://tinyurl.com/FitCoaching-with-Heidi",
+    "hours": "By appointment",
+    "chain": false,
+    "community_member": true,
+    "social": {
+      "facebook": "https://facebook.com/heidi.hommel.reaid/",
+      "instagram": "https://www.instagram.com/heidimayhommel"
+    },
+    "id": 26,
+    "maps_url": "",
+    "slug": "fitcoaching-with-heidi"
+  },
+  {
+    "id": 27,
+    "name": "Gelsosomo's Pizzeria",
+    "category": "Restaurants & Food",
+    "description": "Pizzeria chain serving classic thin-crust pies, pasta & sandwiches in a relaxed setting.",
+    "address": "221 N Randolph St, Macomb, IL 61455",
+    "phone": "(309) 833-5577",
+    "website": "http://gellyspizza.com/",
+    "hours": "Mon–Sat 11AM-9PM, Sun 11AM-8PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "gelsosomos-pizzeria"
+  },
+  {
+    "id": 28,
+    "name": "Haymakers",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "101 S Dudley St, Macomb, IL 61455",
+    "phone": "(309) 833-1064",
+    "website": "http://www.gohaymakers.com/",
+    "hours": "Mon–Tue 10:30AM-1:30PM, Wed–Fri 10:30AM-1:30PM, 5-8PM, Sat 6:30AM-1PM, Sun 10:30AM-1:30PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "haymakers"
+  },
+  {
+    "name": "Hollister Electrical, Plumbing & Heating",
+    "category": "Services",
+    "description": "Full-service HVAC, electrical, and plumbing company proudly serving Western Illinois since 1944. Expert installation, repair, and maintenance for homes and businesses — with 24/7 emergency service and 100% satisfaction guaranteed.",
+    "address": "4007 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-2921",
+    "website": "https://hollisterelectricalplumbingandheating.com/",
+    "hours": "Mon–Fri 8am–5pm, Sat 9am–3pm",
+    "chain": false,
+    "community_member": false,
+    "social": {
+      "facebook": "https://www.facebook.com/p/Hollister-Electrical-Plumbing-Heating-100057269356820/",
+      "instagram": ""
+    },
+    "id": 29,
+    "maps_url": "",
+    "slug": "hollister-electrical-plumbing-and-heating"
+  },
+  {
+    "id": 30,
+    "name": "Hollister Home Center",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "4001 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-1000",
+    "website": "http://shop.hollisterhomecenter.com/",
+    "hours": "Mon–Sat 10AM-8PM, Sun 10AM-5PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "hollister-home-center"
+  },
+  {
+    "id": 31,
+    "name": "Hometown Café",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "1302 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 575-3058",
+    "website": "",
+    "hours": "Mon 6AM-2PM, Tue Closed, Wed–Sun 6AM-2PM",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=100057395261842",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "hometown-café"
+  },
+  {
+    "id": 32,
+    "name": "Ice House",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "301 N Campbell St, Macomb, IL 61455",
+    "phone": "",
+    "website": "https://www.icehousemacomb.com/",
+    "hours": "Mon–Fri 7AM-6PM, Sat 8AM-6PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "ice-house"
+  },
+  {
+    "id": 33,
+    "name": "International Sandwich Shop of Macomb",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "711 W Adams Rd, Macomb, IL 61455",
+    "phone": "(309) 833-1910",
+    "website": "http://www.internationalsandwichshop1.com/",
+    "hours": "Mon–Tue Closed, Wed–Sun 7AM-3PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "international-sandwich-shop-of-macomb"
+  },
+  {
+    "id": 34,
+    "name": "Jackson Street Market",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "1601 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 421-0148",
+    "website": "http://www.jacksonstreetmarket.com/",
+    "hours": "Mon–Fri 1-8PM, Sat 12-8PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "jackson-street-market"
+  },
+  {
+    "id": 35,
+    "name": "Jackson Street Pub",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "835 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 837-9502",
+    "website": "http://jackson-street-pub.edan.io/",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "jackson-street-pub"
+  },
+  {
+    "id": 36,
+    "name": "JB Hawks Discount Tobacco and Vape",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "415 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-1383",
+    "website": "http://jbhawks.com/",
+    "hours": "Mon–Fri 7AM-11PM, Sat 8AM-11PM, Sun 9AM-10PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "jb-hawks-discount-tobacco-and-vape"
+  },
+  {
+    "id": 37,
+    "name": "JBee Designs",
+    "category": "Services",
+    "description": "",
+    "address": "17 East Side Square, Macomb, IL 61455",
+    "phone": "(309) 333-0637",
+    "website": "",
+    "hours": "Mon–Fri 9AM-5:30PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "jbee-designs"
+  },
+  {
+    "id": 38,
+    "name": "Junior’s Full Service Garage",
+    "category": "Services",
+    "description": "",
+    "address": "525 E Jackson, Macomb, IL 61455",
+    "phone": "(708) 200-7399",
+    "website": "",
+    "hours": "Mon–Fri 8AM-5PM, Sat 8AM-4PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "juniors-full-service-garage"
+  },
+  {
+    "name": "Klutch Door Pros",
+    "category": "Services",
+    "description": "Professional 24/7 garage door repair, installation, and maintenance for residential and commercial clients across Western Illinois. Same-day emergency service available.",
+    "address": "Macomb, IL 61455",
+    "phone": "(217) 242-1734",
+    "website": "https://klutchdoorpros.com/",
+    "hours": "Open 24/7",
+    "chain": false,
+    "community_member": false,
+    "maps_url": "https://maps.app.goo.gl/bixVNHuLGoBSjQe27",
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=100073067070990",
+      "instagram": ""
+    },
+    "id": 39,
+    "slug": "klutch-door-pros"
+  },
+  {
+    "id": 40,
+    "name": "Lali’s Discount Liquor",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "342 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 588-4771",
+    "website": "",
+    "hours": "Mon–Thu 10AM-10PM, Fri–Sat 10AM-11PM, Sun 12-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "lalis-discount-liquor"
+  },
+  {
+    "id": 41,
+    "name": "Larry A's Pizza",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "1506 E Jackson, Macomb, IL 61455",
+    "phone": "(309) 837-4999",
+    "website": "http://www.larryaspizza.com/",
+    "hours": "Mon–Sat 11AM-12AM, Sun 11AM-10PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "larry-as-pizza"
+  },
+  {
+    "id": 42,
+    "name": "Level Up Nutrition Macomb",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "1601 W Jackson St # 101, Macomb, IL 61455",
+    "phone": "",
+    "website": "",
+    "hours": "Mon Closed, Tue–Thu 11AM-6:30PM, Fri 11AM-2PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "level-up-nutrition-macomb"
+  },
+  {
+    "id": 43,
+    "name": "Lil' Stitches",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "613 E Pierce St, Macomb, IL 61455",
+    "phone": "(309) 837-2909",
+    "website": "",
+    "hours": "Mon–Fri 9AM-5PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=100063696686626",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "lil-stitches"
+  },
+  {
+    "id": 44,
+    "name": "Los Charros",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "1514 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 575-3020",
+    "website": "",
+    "hours": "Mon 4-9PM, Tue 11AM-1:30PM, 4-9PM, Wed Closed, Thu 11AM-1:30PM, 4-9PM, Fri 11AM-1:30PM, 4-10PM, Sat 4-10PM, Sun 4-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/Los-Charros-Macomb-1054208144764737/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "los-charros"
+  },
+  {
+    "id": 45,
+    "name": "Los Charros East",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "1319 E Jackson, Macomb, IL 61455",
+    "phone": "(309) 575-4929",
+    "website": "",
+    "hours": "Mon–Sat 11AM-10PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "los-charros-east"
+  },
+  {
+    "id": 46,
+    "name": "Macomb Family Restaurant",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "1302 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 421-0339",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "macomb-family-restaurant"
+  },
+  {
+    "id": 47,
+    "name": "Macomb Food Co-op",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "211 S McArthur St, Macomb, IL 61455",
+    "phone": "(309) 255-5572",
+    "website": "http://macombfoodcoop.net/",
+    "hours": "Mon–Sat 10AM-7PM, Sun 12-5PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "macomb-food-co-op"
+  },
+  {
+    "id": 48,
+    "name": "Macomb Medical Equipment & Supply",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "531 E Grant St, Macomb, IL 61455",
+    "phone": "(309) 837-6161",
+    "website": "https://www.blessinghealth.org/locations/macomb-medical-equipment-supply",
+    "hours": "Mon–Fri 8AM-5PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "macomb-medical-equipment-and-supply"
+  },
+  {
+    "name": "Macomb Park District",
+    "category": "Entertainment & Events",
+    "description": "Serving Macomb residents with recreational programs, facilities, and green spaces for all ages — from sports leagues and fitness to community events and outdoor parks.",
+    "address": "1406 N Randolph St, Macomb, IL 61455",
+    "phone": "(309) 833-4562",
+    "website": "https://macombparkdistrict.com/",
+    "hours": "Mon–Fri 8am–4pm",
+    "chain": false,
+    "community_member": true,
+    "maps_url": "https://maps.app.goo.gl/q84eZV6P4eEfBZXTA",
+    "slug": "macomb-park-district",
+    "social": {
+      "facebook": "https://www.facebook.com/macombparks/",
+      "instagram": "https://www.instagram.com/macombparks/"
+    },
+    "id": 49
+  },
+  {
+    "id": 50,
+    "name": "Macombopoly",
+    "category": "Entertainment & Events",
+    "description": "",
+    "address": "120 E Calhoun St, Macomb, IL 61455",
+    "phone": "(309) 833-1315",
+    "website": "https://www.visitforgottonia.com/macombopoly-the-worlds-largest-monopoly-game/",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "macombopoly"
+  },
+  {
+    "id": 51,
+    "name": "Maru Hibachi Sushi Ramen",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "1710 E Jackson Ste F, Macomb, IL 61455",
+    "phone": "",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/people/MARU-Hibachi-Sushi-Ramen/61586475723471/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "maru-hibachi-sushi-ramen"
+  },
+  {
+    "id": 52,
+    "name": "Michael's Hair Designers",
+    "category": "Services",
+    "description": "",
+    "address": "22 West Side Square, Macomb, IL 61455",
+    "phone": "(309) 837-6411",
+    "website": "http://michaelshairdesigners.com/",
+    "hours": "Mon Closed, Tue–Fri 9AM-5PM, Sat 9AM-1PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "michaels-hair-designers"
+  },
+  {
+    "id": 53,
+    "name": "Mili's King Gyros",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "15 East Side Square, Macomb, IL 61455",
+    "phone": "(309) 259-9222",
+    "website": "",
+    "hours": "Mon Closed, Tue–Sat 4-9PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "milis-king-gyros"
+  },
+  {
+    "id": 54,
+    "name": "Modern Home Outlet Center",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "3000 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 837-6480",
+    "website": "",
+    "hours": "Mon Closed, Tue–Fri 10AM-4PM, Sat 10AM-2PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/p/Modern-Home-Outlet-Center-100066548425600/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "modern-home-outlet-center"
+  },
+  {
+    "id": 55,
+    "name": "Mr. Sweeper",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "204 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 837-3536",
+    "website": "",
+    "hours": "Mon–Fri 7AM-3PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "mr-sweeper"
+  },
+  {
+    "id": 56,
+    "name": "Naez Ink",
+    "category": "Services",
+    "description": "",
+    "address": "121 North Scotland Street Maclan Plaza, Macomb, IL 61455",
+    "phone": "(630) 815-6661",
+    "website": "http://www.tattoosbynaez.com/",
+    "hours": "Mon–Fri 8AM-5PM, Sat 8AM-12PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "naez-ink"
+  },
+  {
+    "id": 57,
+    "name": "Nelson's Clothing Store",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "104 N Side Square, Macomb, IL 61455",
+    "phone": "(309) 833-2493",
+    "website": "https://nelsonsclothing.com/",
+    "hours": "Mon–Sat 10AM-5PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "nelsons-clothing-store"
+  },
+  {
+    "id": 58,
+    "name": "New Copperfield's Book Service",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "120 N Side Square, Macomb, IL 61455",
+    "phone": "(309) 837-3052",
+    "website": "",
+    "hours": "Mon–Sat 10:30AM-5PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/NewCopperfields/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "new-copperfields-book-service"
+  },
+  {
+    "id": 59,
+    "name": "No Place Like Home",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "421 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-1150",
+    "website": "",
+    "hours": "Mon–Fri 6-9AM, 11AM-1PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "no-place-like-home"
+  },
+  {
+    "id": 60,
+    "name": "Park Place",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "127 E Carroll St, Macomb, IL 61455",
+    "phone": "",
+    "website": "",
+    "hours": "Mon 7PM-1AM, Tue Closed, Wed 5PM-1AM, Thu 7PM-1AM, Fri 4PM-2AM, Sat 5PM-2AM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/parkplacemacomb",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "park-place"
+  },
+  {
+    "id": 61,
+    "name": "Parnassus Antiques & Curios",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "127 N Randolph St, Macomb, IL 61455",
+    "phone": "(309) 836-6873",
+    "website": "http://parnassusantiques.com/",
+    "hours": "Mon–Sat 1-5PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "parnassus-antiques-and-curios"
+  },
+  {
+    "id": 62,
+    "name": "Passi African Hair Braiding",
+    "category": "Services",
+    "description": "",
+    "address": "12 West Side Square, Macomb, IL 61455",
+    "phone": "(309) 833-2433",
+    "website": "",
+    "hours": "Mon–Fri 8AM-4PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "passi-african-hair-braiding"
+  },
+  {
+    "id": 63,
+    "name": "Pawn Central",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "324 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 837-1218",
+    "website": "https://www.pawncentral.com/",
+    "hours": "Mon–Fri 10AM-5PM, Sat 10AM-3PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "pawn-central"
+  },
+  {
+    "id": 64,
+    "name": "Princess Shoppe",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "1520 E Jackson, Macomb, IL 61455",
+    "phone": "(309) 837-2986",
+    "website": "",
+    "hours": "Mon–Tue Closed, Wed–Fri 10AM-5PM, Sat 10AM-2PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/princessshoppe/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "princess-shoppe"
+  },
+  {
+    "id": 65,
+    "name": "Quality Inn Macomb near University Area",
+    "category": "Stay",
+    "description": "Casual budget hotel with an indoor pool & hot tub, plus free hot breakfast buffet & WiFi.",
+    "address": "1646 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 588-4001",
+    "website": "https://www.choicehotels.com/illinois/macomb/quality-inn-hotels?brand=QI",
+    "hours": "Mon–Tue Closed, Wed 9PM-1AM, Thu Closed, Fri–Sat 9PM-2AM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "quality-inn-macomb-near-university-area"
+  },
+  {
+    "id": 66,
+    "name": "RNJ Distribution Inc.",
+    "category": "Services",
+    "description": "",
+    "address": "219 S Johnson St, Macomb, IL 61455",
+    "phone": "(877) 357-0295",
+    "website": "http://palmspringsbottledwater.com/",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "rnj-distribution-inc"
+  },
+  {
+    "name": "Rooted Wellness Preventative Health & Healing",
+    "category": "Health & Wellness",
+    "description": "Integrative wellness services promoting relaxation, stress relief, and overall balance. Personalized healing experiences tailored to support your wellness journey.",
+    "address": "Macomb, IL 61455",
+    "phone": "(309) 333-1085",
+    "website": "https://www.rootedwellnesshealing.com",
+    "hours": "Mon–Fri 8am–5pm",
+    "chain": false,
+    "community_member": false,
+    "maps_url": "https://maps.app.goo.gl/UrZAyKJhGRpWoFxCA",
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=61580263334252",
+      "instagram": ""
+    },
+    "id": 67,
+    "slug": "rooted-wellness-preventative-health-and-healing"
+  },
+  {
+    "id": 68,
+    "name": "Royal Printing",
+    "category": "Services",
+    "description": "",
+    "address": "319 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 833-2845",
+    "website": "http://www.royal-printing.com/",
+    "hours": "Mon 11AM-6PM, Tue–Fri 2-6PM, Sat 11AM-6PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "royal-printing"
+  },
+  {
+    "id": 69,
+    "name": "Rubix Vaporizer's & Smoking Accessories",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "118 N Side Square, Macomb, IL 61455",
+    "phone": "(309) 421-3930",
+    "website": "",
+    "hours": "Mon–Sun 9AM-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "rubix-vaporizers-and-smoking-accessories"
+  },
+  {
+    "id": 70,
+    "name": "S&S SmokeFactory",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "814 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 331-3320",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/share/19DP7P8FCP/",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "sands-smokefactory"
+  },
+  {
+    "id": 71,
+    "name": "Sesame Garden",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "112 N Scotland St, Macomb, IL 61455",
+    "phone": "(309) 833-5858",
+    "website": "http://www.sesamegardenmacomb.com/",
+    "hours": "Mon Closed, Tue–Sat 7AM-2PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "sesame-garden"
+  },
+  {
+    "id": 72,
+    "name": "Signmaker of Macomb",
+    "category": "Services",
+    "description": "",
+    "address": "224 S Normal St, Macomb, IL 61455",
+    "phone": "(309) 836-7446",
+    "website": "http://www.signmakerofmacomb.net/",
+    "hours": "Mon–Fri 8-11AM, 12-3PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "signmaker-of-macomb"
+  },
+  {
+    "id": 73,
+    "name": "Sir Lawrence's",
+    "category": "Services",
+    "description": "",
+    "address": "129 S Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 837-1144",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "sir-lawrences"
+  },
+  {
+    "id": 74,
+    "name": "Smith Garden Center",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "1110 E Calhoun St, Macomb, IL 61455",
+    "phone": "(309) 837-1982",
+    "website": "https://smithgardenmacomb.com/",
+    "hours": "Mon–Sat 9AM-6PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "smith-garden-center"
+  },
+  {
+    "id": 75,
+    "name": "SMOKE TIMES",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "901 W Jackson St, Macomb, IL 61455",
+    "phone": "(773) 673-9663",
+    "website": "",
+    "hours": "Mon–Thu 9AM-9PM, Fri–Sat 9AM-10PM, Sun 9AM-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "smoke-times"
+  },
+  {
+    "id": 76,
+    "name": "Spellbound Stories",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "5 East Side Square, Macomb, IL 61455",
+    "phone": "(309) 837-7300",
+    "website": "http://www.spellboundstoriesllc.com/",
+    "hours": "Mon Closed, Tue–Sat 10AM-6PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "spellbound-stories"
+  },
+  {
+    "id": 77,
+    "name": "Sports Corner @ 124",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "124 N Randolph St, Macomb, IL 61455",
+    "phone": "(309) 421-0165",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "sports-corner-124"
+  },
+  {
+    "id": 78,
+    "name": "Square Music Company",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "122 N Side Square, Macomb, IL 61455",
+    "phone": "(309) 431-2428",
+    "website": "https://squaremusic.co/store-locations/macomb-il/",
+    "hours": "Mon Closed, Tue–Thu 10AM-5PM, Fri–Sat 10AM-4PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "square-music-company"
+  },
+  {
+    "id": 79,
+    "name": "Star Motel In Macomb",
+    "category": "Stay",
+    "description": "",
+    "address": "1507 E Jackson, Macomb, IL 61455",
+    "phone": "(309) 837-4817",
+    "website": "http://www.starmotelmacomb.com/",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "star-motel-in-macomb"
+  },
+  {
+    "id": 80,
+    "name": "Sullivan Taylor Uptown",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "119 S Randolph St, Macomb, IL 61455",
+    "phone": "(309) 836-7064",
+    "website": "",
+    "hours": "Mon–Tue 7PM-1AM, Wed 5PM-1AM, Thu 7PM-1AM, Fri 6-11AM, 4PM-2AM, Sat 7PM-2AM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "sullivan-taylor-uptown"
+  },
+  {
+    "id": 81,
+    "name": "Swede's Auto Body",
+    "category": "Services",
+    "description": "",
+    "address": "328 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 833-2288",
+    "website": "",
+    "hours": "Mon Closed, Tue–Fri 8AM-5:30PM, Sat 8AM-5PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=100083234617137",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "swedes-auto-body"
+  },
+  {
+    "id": 82,
+    "name": "The Barber Studio",
+    "category": "Services",
+    "description": "",
+    "address": "141 S Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 340-9352",
+    "website": "https://thebarberstudio41.booksy.com/",
+    "hours": "Mon–Wed 10AM-5PM, Thu Closed, Fri–Sat 1-5PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-barber-studio"
+  },
+  {
+    "id": 83,
+    "name": "The Birds Nest Knit & More",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "115 S Side Square, Macomb, IL 61455",
+    "phone": "(309) 313-2826",
+    "website": "http://birdsnestmacomb.com/",
+    "hours": "Mon–Sat 10AM-8PM, Sun 12-5PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-birds-nest-knit-and-more"
+  },
+  {
+    "id": 84,
+    "name": "The breakfast house",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "118 S Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 421-0033",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-breakfast-house"
+  },
+  {
+    "id": 85,
+    "name": "The Café",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "8 West Side Square, Macomb, IL 61455",
+    "phone": "(309) 837-4272",
+    "website": "",
+    "hours": "Mon Closed, Tue–Sat 11AM-1:30PM, 4-9PM, Sun 4-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-café"
+  },
+  {
+    "id": 86,
+    "name": "The Crafty Coop, LLC",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "206 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 331-0965",
+    "website": "http://www.thecraftycoopmacomb.com/",
+    "hours": "Mon–Tue Closed, Wed–Fri 4:30-7:30PM, Sat 10AM-6PM, Sun 12-5PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-crafty-coop-llc"
+  },
+  {
+    "id": 87,
+    "name": "The Crossing Thrift Store - Macomb",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "1606 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 837-1807",
+    "website": "https://www.thecrossing.net/thrift-stores",
+    "hours": "Mon–Sat 7AM-9PM, Sun 8AM-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-crossing-thrift-store-macomb"
+  },
+  {
+    "id": 88,
+    "name": "The Forum/Two Dogs",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "124 N Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 252-1371",
+    "website": "http://www.theforumlive.com/",
+    "hours": "Mon–Sun 10:30AM-10PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-forumtwo-dogs"
+  },
+  {
+    "id": 89,
+    "name": "The Old Dairy",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "210 S Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 837-6700",
+    "website": "http://www.olddairymacomb.com/",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-old-dairy"
+  },
+  {
+    "id": 90,
+    "name": "The R & R Spa",
+    "category": "Services",
+    "description": "",
+    "address": "102 N Side Square, Macomb, IL 61455",
+    "phone": "(309) 833-3401",
+    "website": "https://therandrspa.glossgenius.com/",
+    "hours": "Mon–Wed Closed, Thu–Sun 2-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-r-and-r-spa"
+  },
+  {
+    "id": 91,
+    "name": "The Ritz",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "215 N Randolph St, Macomb, IL 61455",
+    "phone": "(309) 421-0537",
+    "website": "",
+    "hours": "Mon Closed, Tue–Sat 11AM-8PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/theritzsj",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-ritz"
+  },
+  {
+    "id": 92,
+    "name": "The Shack - Macomb",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "221 E Jackson, Macomb, IL 61455",
+    "phone": "",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "https://www.facebook.com/theshackmacomb",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-shack-macomb"
+  },
+  {
+    "id": 93,
+    "name": "The Wine Sellers",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "121 S Randolph St, Macomb, IL 61455",
+    "phone": "(309) 836-9463",
+    "website": "https://www.yourwinesellers.com/",
+    "hours": "Mon–Sun 6AM-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "the-wine-sellers"
+  },
+  {
+    "name": "Three Sisters Garden",
+    "category": "Services",
+    "description": "Locally grown seasonal flowers from our Macomb farm. We offer wrapped bouquets, arrangements, and wedding and event florals, with local delivery or porch pickup available.",
+    "address": "421 W Jefferson St, Macomb, IL 61455",
+    "phone": "(417) 569-8669",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "community_member": true,
+    "social": {
+      "facebook": "https://www.facebook.com/share/17z5Nx9GLm/",
+      "instagram": "https://instagram.com/three.sisters.garden"
+    },
+    "id": 94,
+    "maps_url": "",
+    "slug": "three-sisters-garden"
+  },
+  {
+    "id": 95,
+    "name": "Tom Hunt Countertop and Cabinet Shop",
+    "category": "Services",
+    "description": "",
+    "address": "112 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 837-2191",
+    "website": "",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "tom-hunt-countertop-and-cabinet-shop"
+  },
+  {
+    "id": 96,
+    "name": "Trail's End Concessions",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "6250 County Rd 200 E, Tennessee, IL 62374",
+    "phone": "(319) 795-8802",
+    "website": "https://www.trails-end-concessions.com",
+    "hours": "Mon Closed, Tue 5:30AM-1PM, 5-7:30PM, Wed Closed, Thu–Fri 5:30AM-1PM, Sat 5:30-10:30AM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "trails-end-concessions"
+  },
+  {
+    "id": 97,
+    "name": "U-Store-It",
+    "category": "Services",
+    "description": "",
+    "address": "1420 E Carroll St, Macomb, IL 61455",
+    "phone": "(309) 837-6434",
+    "website": "https://rentselfstoragehere.com/storage-locations/il/macomb/u-store-it-macomb-carroll-st/",
+    "hours": "Mon–Sat 8AM-7PM, Sun 8AM-12PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "u-store-it"
+  },
+  {
+    "name": "UM Autos",
+    "category": "Services",
+    "description": "Small family-owned dealership in Macomb selling quality pre-owned vehicles at great prices. We also buy cars.",
+    "address": "230 W Jackson, Macomb, IL 61455",
+    "phone": "(309) 836-2277",
+    "website": "https://umautos.com",
+    "hours": "Mon–Fri 10am–5pm, Sat 10am–2pm",
+    "chain": false,
+    "community_member": true,
+    "social": {
+      "facebook": "https://www.facebook.com/umautos/",
+      "instagram": ""
+    },
+    "id": 98,
+    "maps_url": "https://maps.app.goo.gl/97yZMsfXfN98Jb3D7",
+    "slug": "um-autos"
+  },
+  {
+    "id": 99,
+    "name": "Vitale's Restaurant & Pizzeria",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "403 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-4260",
+    "website": "https://vitalesmacomb.com/",
+    "hours": "",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "vitales-restaurant-and-pizzeria"
+  },
+  {
+    "id": 100,
+    "name": "West Pierce Liquors",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "111 W Pierce St, Macomb, IL 61455",
+    "phone": "(309) 295-1545",
+    "website": "",
+    "hours": "Mon–Sun 7:30AM-8PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "west-pierce-liquors"
+  },
+  {
+    "id": 101,
+    "name": "Western Illinois Museum",
+    "category": "Entertainment & Events",
+    "description": "",
+    "address": "201 S Lafayette St, Macomb, IL 61455",
+    "phone": "(309) 837-2750",
+    "website": "http://wimuseum.org/",
+    "hours": "Mon–Fri 8AM-12PM, 1-5PM, Sat–Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "western-illinois-museum"
+  },
+  {
+    "id": 102,
+    "name": "Windy City Cannabis",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "518 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 822-3050",
+    "website": "https://www.windycitycannabis.com/locations/macomb",
+    "hours": "Mon–Sat 10AM-5PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "windy-city-cannabis"
+  },
+  {
+    "id": 103,
+    "name": "YMCA Instant Replay",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "318 E Calhoun St, Macomb, IL 61455",
+    "phone": "(309) 833-2129",
+    "website": "",
+    "hours": "Mon–Fri Closed, Sat 9AM-12PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "ymca-instant-replay"
+  },
+  {
+    "id": 104,
+    "name": "Your CBD Store | SUNMED - Macomb, IL",
+    "category": "Retail & Shopping",
+    "description": "",
+    "address": "833 N Lafayette St Suite 1, Macomb, IL 61455",
+    "phone": "(309) 218-1342",
+    "website": "https://getsunmed.com/",
+    "hours": "Mon–Fri 10AM-4:30PM, Sat 10AM-3PM, Sun Closed",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "your-cbd-store-sunmed-macomb-il"
+  },
+  {
+    "id": 105,
+    "name": "Yummy Chen's",
+    "category": "Restaurants & Food",
+    "description": "",
+    "address": "531 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 836-6616",
+    "website": "http://www.yummychens.com/",
+    "hours": "Mon–Wed 6AM-2PM, Thu–Sat 6AM-8PM, Sun 6AM-2PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "yummy-chens"
+  },
+  {
+    "id": 106,
+    "name": "Z’s Breakfast and Lunch",
+    "category": "Restaurants & Food",
+    "description": "American staples offered for breakfast & lunch in a low-key, time-tested space with a small patio.",
+    "address": "307 W University Dr, Macomb, IL 61455",
+    "phone": "(309) 836-2938",
+    "website": "",
+    "hours": "Mon Closed, Tue–Sun 11AM-9PM",
+    "chain": false,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "zs-breakfast-and-lunch"
+  },
+  {
+    "id": 107,
+    "name": "Ace Hardware",
+    "category": "Retail & Shopping",
+    "description": "Hardware store stocking household tools, garden supplies, home decor & more.",
+    "address": "West Side Lumber Company, 1301 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-4145",
+    "website": "https://www.acehardware.com/store-details/09555%3Futm_source%3Dgoogle%26utm_medium%3Dlocalstore%26utm_campaign%3D",
+    "hours": "Mon–Fri 7AM-6PM, Sat 8AM-5PM, Sun 11AM-3PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "ace-hardware"
+  },
+  {
+    "id": 108,
+    "name": "Cato Fashions",
+    "category": "Retail & Shopping",
+    "description": "Chain with stylish apparel for women ranging from junior to plus sizes, along with accessories.",
+    "address": "1710 E Jackson, Macomb, IL 61455",
+    "phone": "(309) 836-3850",
+    "website": "https://www.catofashions.com/",
+    "hours": "Mon–Sat 10AM-9PM, Sun 11AM-7PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "cato-fashions"
+  },
+  {
+    "id": 109,
+    "name": "Dairy Queen (Treat)",
+    "category": "Restaurants & Food",
+    "description": "Soft-serve ice cream & signature shakes top the menu at this classic burger & fries fast-food chain.",
+    "address": "936 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-4300",
+    "website": "https://www.dairyqueen.com/en-us/locations/il/macomb/936-w-jackson-st/11384/",
+    "hours": "Mon–Sun 5:30AM-10PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "dairy-queen-treat"
+  },
+  {
+    "id": 110,
+    "name": "Goodwill",
+    "category": "Retail & Shopping",
+    "description": "Long-standing nonprofit chain with a range of pre-owned clothing, furniture, housewares & more.",
+    "address": "1522 E Carroll St, Macomb, IL 61455",
+    "phone": "(309) 421-0595",
+    "website": "http://www.goodwillpeo.org/",
+    "hours": "Mon–Sat 9AM-9PM, Sun 11AM-7PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "goodwill"
+  },
+  {
+    "id": 111,
+    "name": "Great Clips",
+    "category": "Services",
+    "description": "Casual salon offering haircuts for adults & kids along with professional styling products for sale.",
+    "address": "1736 E Jackson Suite B, Macomb, IL 61455",
+    "phone": "(309) 295-8388",
+    "website": "https://salons.greatclips.com/us/il/macomb/1736-east-jackson-st",
+    "hours": "Mon–Fri 9AM-6PM, Sat 9AM-4PM, Sun Closed",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "great-clips"
+  },
+  {
+    "id": 112,
+    "name": "Jimmy John's",
+    "category": "Restaurants & Food",
+    "description": "Counter-serve chain specializing in sub & club sandwiches, plus signature potato chips.",
+    "address": "821 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 836-6100",
+    "website": "https://locations.jimmyjohns.com/us/il/macomb",
+    "hours": "Mon–Thu 11AM-9PM, Fri–Sat 11AM-10PM, Sun 11AM-9PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "jimmy-johns"
+  },
+  {
+    "id": 113,
+    "name": "Maurices",
+    "category": "Retail & Shopping",
+    "description": "Women's clothing chain for current fashions in a range of sizes, plus footwear & accessories.",
+    "address": "1690 E Jackson A, Macomb, IL 61455",
+    "phone": "(309) 837-2625",
+    "website": "https://locations.maurices.com/us/il/macomb/1690-east-jackson",
+    "hours": "Mon–Fri 10AM-5:30PM, Sat 10AM-4PM, Sun Closed",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "maurices"
+  },
+  {
+    "id": 114,
+    "name": "Pet Supplies Plus Macomb",
+    "category": "Retail & Shopping",
+    "description": "Chain carrying natural & U.S.-made pet supplies, plus services such as grooming & adoption.",
+    "address": "103B S Dudley St, Macomb, IL 61455",
+    "phone": "(309) 833-1111",
+    "website": "https://www.petsuppliesplus.com/store/il/macomb/4187-macomb/4187",
+    "hours": "Mon–Sat 9AM-8PM, Sun 10AM-6PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "pet-supplies-plus-macomb"
+  }
+]

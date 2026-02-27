@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary Meta -->
+  <title>InMacombIL | Local Business Directory — Macomb, Illinois</title>
+  <meta name="description" content="Discover and support locally owned businesses in Macomb, IL. Browse restaurants, shops, services, entertainment, and places to stay in McDonough County's favorite community directory." />
+  <meta name="keywords" content="Macomb Illinois businesses, local restaurants Macomb IL, shopping Macomb Illinois, things to do Macomb IL, McDonough County business directory, eat shop Macomb" />
+  <meta name="author" content="InMacombIL.com" />
+  <link rel="canonical" href="https://www.inmacombil.com/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="alternate icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.inmacombil.com/" />
+  <meta property="og:title" content="InMacombIL — Local Business Directory for Macomb, Illinois" />
+  <meta property="og:description" content="Shop local. Eat local. Live local. Browse 100+ locally owned businesses in Macomb, IL — restaurants, shops, services, and more. Sister site to the Eat & Shop in Macomb IL Facebook group." />
+  <meta property="og:image" content="https://www.inmacombil.com/courthouse.jpg" />
+  <meta property="og:image:width" content="400" />
+  <meta property="og:image:height" content="400" />
+  <meta property="og:image:alt" content="Macomb Illinois Courthouse — InMacombIL Local Business Directory" />
+  <meta property="og:site_name" content="InMacombIL" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://www.inmacombil.com/" />
+  <meta name="twitter:title" content="InMacombIL — Local Business Directory for Macomb, Illinois" />
+  <meta name="twitter:description" content="Shop local. Eat local. Live local. Browse locally owned businesses in Macomb, IL — restaurants, shops, services, and more." />
+  <meta name="twitter:image" content="https://www.inmacombil.com/courthouse.jpg" />
+
+  <!-- Local Business Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "InMacombIL",
+    "url": "https://www.inmacombil.com",
+    "description": "Local business directory for Macomb, Illinois — restaurants, shopping, services, entertainment, and places to stay in McDonough County.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "InMacombIL",
+      "url": "https://www.inmacombil.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.inmacombil.com/favicon.png"
+      },
+      "sameAs": [
+        "https://www.facebook.com/groups/eatandshopmacombil"
+      ]
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.inmacombil.com/?q={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "InMacombIL Business Directory",
+    "description": "Community business directory for Macomb, Illinois serving McDonough County.",
+    "url": "https://www.inmacombil.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Macomb",
+      "addressRegion": "IL",
+      "postalCode": "61455",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.4592,
+      "longitude": -90.6718
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Macomb",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "McDonough County, Illinois"
+      }
+    },
+    "sameAs": [
+      "https://www.facebook.com/groups/eatandshopmacombil"
+    ]
+  }
+  </script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GJVVMZ4FD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9GJVVMZ4FD');
+</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream:       #f5f0f8;
+      --warm-white:  #faf8fc;
+      --tan:         #e4d9ed;
+      --brown-light: #b89fc8;
+      --brown:       #7a5a9a;
+      --brown-dark:  #4a2d72;
+      --espresso:    #1e0a38;
+      --sage:        #7a8c6e;
+      --rust:        #8b5c38;
+      --rust-light:  #a8734a;
+      --gold:        #c9973a;
+      --text:        #2a1540;
+      --text-muted:  #6a5080;
+      --shadow:      rgba(30, 10, 56, 0.13);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      background-color: var(--warm-white);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--espresso);
+      background-image:
+        radial-gradient(ellipse at 20% 0%, rgba(120, 60, 200, 0.55) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 100%, rgba(201, 151, 58, 0.25) 0%, transparent 55%);
+      color: var(--cream);
+      padding: 56px 24px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.025'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .header-inner { position: relative; max-width: 800px; margin: 0 auto; }
+
+    .header-eyebrow {
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 300;
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--brown-light);
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      color: var(--cream);
+      margin-bottom: 8px;
+    }
+
+    header h1 span { color: var(--gold); }
+
+    .header-tagline {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--brown-light);
+      margin-top: 12px;
+      margin-bottom: 0;
+    }
+
+    .header-fb-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 50px;
+      padding: 7px 16px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--brown-light);
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .header-fb-badge:hover { background: rgba(255,255,255,0.14); }
+    .header-fb-badge svg { flex-shrink: 0; }
+
+    .header-submit-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 8px;
+      margin-left: 10px;
+      background: var(--gold);
+      border-radius: 50px;
+      padding: 8px 20px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--espresso);
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .header-submit-btn:hover {
+      background: #dba832;
+      transform: translateY(-1px);
+    }
+    .header-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    /* ── CONTROLS ── */
+    .controls {
+      background: #e8e0f0;
+      border-bottom: 1px solid var(--brown-light);
+      padding: 20px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px var(--shadow);
+    }
+
+    .controls-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    #search {
+      width: 100%;
+      padding: 10px 14px 10px 42px;
+      border: 1.5px solid var(--brown-light);
+      border-radius: 8px;
+      background: var(--warm-white);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.95rem;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    #search:focus {
+      border-color: var(--brown);
+      box-shadow: 0 0 0 3px rgba(139, 99, 64, 0.15);
+    }
+    #search::placeholder { color: var(--text-muted); }
+
+    .filter-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      padding: 7px 14px;
+      border-radius: 50px;
+      border: 1.5px solid var(--brown-light);
+      background: transparent;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--brown-dark);
+      cursor: pointer;
+      transition: all 0.18s;
+      white-space: nowrap;
+    }
+    .tag:hover { background: var(--brown-light); color: var(--warm-white); border-color: var(--brown-light); }
+    .tag.active { background: var(--brown-dark); color: var(--cream); border-color: var(--brown-dark); }
+
+    /* ── RESULTS COUNT ── */
+    .results-bar {
+      max-width: 1200px;
+      margin: 28px auto 0;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .results-count {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .results-count strong {
+      font-style: normal;
+      color: var(--brown-dark);
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 600;
+    }
+
+    /* ── GRID ── */
+    .directory-grid {
+      max-width: 1200px;
+      margin: 20px auto 60px;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background: var(--warm-white);
+      border: 1px solid var(--tan);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px var(--shadow);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+      display: flex;
+      flex-direction: column;
+      animation: fadeUp 0.35s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 28px rgba(46, 26, 14, 0.16);
+    }
+
+    .card-header {
+      padding: 20px 20px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+    }
+
+    .card-title-group { flex: 1; min-width: 0; }
+
+    .card-category {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+
+    .card-name {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      line-height: 1.25;
+      color: var(--espresso);
+    }
+
+    .card-body {
+      padding: 14px 20px;
+      flex: 1;
+    }
+
+    .card-desc {
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .card-details { display: flex; flex-direction: column; gap: 7px; }
+
+    .detail-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.83rem;
+      color: var(--text);
+    }
+
+    .detail-row svg { flex-shrink: 0; margin-top: 1px; color: var(--brown); }
+    .detail-row span { line-height: 1.45; }
+    .detail-row a { color: var(--rust); text-decoration: none; font-weight: 600; }
+    .detail-row a:hover { text-decoration: underline; }
+
+    .card-footer {
+      padding: 14px 20px;
+      border-top: 1px solid var(--tan);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .social-links { display: flex; gap: 8px; }
+
+    .social-link {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      background: var(--cream);
+      border: 1px solid var(--tan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--brown-dark);
+      text-decoration: none;
+      transition: background 0.18s, color 0.18s;
+    }
+    .social-link:hover { background: var(--brown-dark); color: var(--cream); }
+
+    .website-btn {
+      padding: 7px 16px;
+      border-radius: 6px;
+      background: var(--rust);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      transition: background 0.18s;
+    }
+    .website-btn:hover { background: var(--brown-dark); }
+
+    /* ── CATEGORY COLORS ── */
+    .cat-food        { background: #fef6e8; }
+    .cat-food-icon   { background: #fde8c4; }
+    .cat-food-text   { color: var(--gold); }
+
+    .cat-retail      { background: #f0ecf8; }
+    .cat-retail-icon { background: #dfd5f0; }
+    .cat-retail-text { color: var(--brown); }
+
+    .cat-services      { background: #ece8f5; }
+    .cat-services-icon { background: #d8d0ec; }
+    .cat-services-text { color: var(--brown-dark); }
+
+    .cat-stay        { background: #e8f0f5; }
+    .cat-stay-icon   { background: #ccdde8; }
+    .cat-stay-text   { color: #3a6e8c; }
+
+    .cat-entertainment      { background: #ede8f8; }
+    .cat-entertainment-icon { background: #ddd5f5; }
+    .cat-entertainment-text { color: #6b3fa8; }
+
+    /* professional category removed */
+
+    /* ── CHAIN BADGE ── */
+    .chain-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--tan);
+      color: var(--text-muted);
+      border-radius: 4px;
+      padding: 2px 6px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .local-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(122, 140, 110, 0.18);
+      color: var(--sage);
+      border: 1px solid rgba(122, 140, 110, 0.35);
+      border-radius: 4px;
+      padding: 2px 6px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    /* ── NO RESULTS ── */
+    .no-results {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--text-muted);
+    }
+    .no-results h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+      color: var(--brown);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--espresso);
+      color: var(--brown-light);
+      text-align: center;
+      padding: 36px 24px;
+      font-size: 0.82rem;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    footer p + p { margin-top: 6px; }
+
+    /* ── SUBMIT CTA ── */
+    .submit-cta {
+      background: #ede7f6;
+      border-top: 1px solid var(--tan);
+      padding: 40px 24px;
+      text-align: center;
+    }
+    .submit-cta h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.55rem;
+      color: var(--espresso);
+      margin-bottom: 8px;
+    }
+    .submit-cta p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 480px;
+      margin: 0 auto 20px;
+      line-height: 1.6;
+    }
+    .submit-cta a {
+      display: inline-block;
+      padding: 12px 28px;
+      background: var(--rust);
+      color: #fff;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: background 0.18s;
+    }
+    .submit-cta a:hover { background: var(--brown-dark); }
+
+    @media (max-width: 600px) {
+      .directory-grid { grid-template-columns: 1fr; }
+      .controls-inner { flex-direction: column; align-items: stretch; }
+      .filter-tags { justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <p class="header-eyebrow">Macomb, Illinois 61455</p>
+    <h1>In<span>Macomb</span>IL</h1>
+    <p class="header-tagline">Shop local. Eat local. Live local. &mdash; Macomb's community directory.</p>
+    <div class="header-badges">
+      <a class="header-fb-badge" href="https://www.facebook.com/groups/eatandshopmacombil" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        Join "Eat &amp; Shop in Macomb IL" on Facebook
+      </a>
+      <a class="header-submit-btn" href="https://forms.gle/bVDYBaBRycof36rE9" target="_blank" rel="noopener">
+        ✚ Submit Your Business
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- CONTROLS -->
+<div class="controls">
+  <div class="controls-inner">
+    <div class="search-wrap">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="search" id="search" placeholder="Search businesses…" autocomplete="off" />
+    </div>
+    <div class="filter-tags" id="filters">
+      <button class="tag active" data-cat="All">All</button>
+      <button class="tag" data-cat="Restaurants &amp; Food">🍽 Food</button>
+      <button class="tag" data-cat="Retail &amp; Shopping">🛍 Retail</button>
+      <button class="tag" data-cat="Services">🔧 Services</button>
+      <button class="tag" data-cat="Stay">🏨 Stay</button>
+      <button class="tag" data-cat="Entertainment &amp; Events">🎶 Entertainment</button>
+      <button class="tag tag-local" data-local="true" id="localToggle">★ Local Only</button>
+    </div>
+  </div>
+</div>
+
+<!-- RESULTS COUNT -->
+<div class="results-bar">
+  <p class="results-count" id="results-count"></p>
+</div>
+
+<!-- GRID -->
+<main class="directory-grid" id="grid" aria-live="polite"></main>
+
+<!-- SUBMIT CTA -->
+<section class="submit-cta">
+  <h2>Own a business in Macomb?</h2>
+  <p>Get your business listed in the directory for free. Support the community that supports you.</p>
+  <a href="https://forms.gle/bVDYBaBRycof36rE9" target="_blank" rel="noopener">Submit Your Business →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; <span id="yr"></span> InMacombIL.com &mdash; A community directory for Macomb, Illinois.</p>
+  <p>Sister to the <a href="https://www.facebook.com/groups/eatandshopmacombil" target="_blank" rel="noopener">Eat &amp; Shop in Macomb IL</a> Facebook group.</p>
+<p>Managed by <a href="https://www.studio36west.com" target="_blank" rel="noopener">Studio 36 West Digital Marketing</a>.</p>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const CATEGORY_STYLES = {
+    'Restaurants & Food':      { bg: 'cat-food',          icon: 'cat-food-icon',          text: 'cat-food-text',          emoji: '🍽' },
+    'Retail & Shopping':       { bg: 'cat-retail',        icon: 'cat-retail-icon',        text: 'cat-retail-text',        emoji: '🛍' },
+    'Services':                { bg: 'cat-services',      icon: 'cat-services-icon',      text: 'cat-services-text',      emoji: '🔧' },
+    'Stay':                    { bg: 'cat-stay',          icon: 'cat-stay-icon',          text: 'cat-stay-text',          emoji: '🏨' },
+    'Entertainment & Events':  { bg: 'cat-entertainment', icon: 'cat-entertainment-icon', text: 'cat-entertainment-text', emoji: '🎶' },
+
+  };
+
+  const icons = {
+    address: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>`,
+    phone:   `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.24h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8 9.91a16 16 0 0 0 6.09 6.09l.85-.84a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.9 17z"/></svg>`,
+    hours:   `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
+    fb:      `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>`,
+    ig:      `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>`
+  };
+
+  let businesses = [];
+  let activeCategory = 'All';
+  let searchQuery = '';
+  let localOnly = false;
+
+  async function loadData() {
+    try {
+      const res = await fetch('businesses.json');
+      businesses = await res.json();
+      render();
+    } catch (e) {
+      document.getElementById('grid').innerHTML = '<div class="no-results"><h3>Couldn\'t load listings</h3><p>Make sure businesses.json is in the same folder as index.html.</p></div>';
+    }
+  }
+
+  function render() {
+    const q = searchQuery.toLowerCase();
+    const filtered = businesses.filter(b => {
+      const matchCat = activeCategory === 'All' || b.category === activeCategory;
+      const matchQ = !q || b.name.toLowerCase().includes(q) || b.category.toLowerCase().includes(q) || b.description.toLowerCase().includes(q) || b.address.toLowerCase().includes(q);
+      const matchLocal = !localOnly || !b.chain;
+      return matchCat && matchQ && matchLocal;
+    });
+
+    const count = document.getElementById('results-count');
+    count.innerHTML = filtered.length === businesses.length
+      ? `Showing all <strong>${businesses.length}</strong> local businesses`
+      : `Showing <strong>${filtered.length}</strong> of ${businesses.length} businesses`;
+
+    const grid = document.getElementById('grid');
+
+    if (filtered.length === 0) {
+      grid.innerHTML = '<div class="no-results"><h3>No results found</h3><p>Try a different search or browse all categories.</p></div>';
+      return;
+    }
+
+    grid.innerHTML = filtered.map((b, i) => {
+      const s = CATEGORY_STYLES[b.category] || CATEGORY_STYLES['Services'];
+      const hasSocial = b.social && (b.social.facebook || b.social.instagram);
+      const hasWebsite = b.website && b.website.length > 0;
+
+      return `
+        <article class="card ${s.bg}" style="animation-delay:${i * 0.04}s">
+          <div class="card-header">
+            <div class="card-icon ${s.icon}" role="img" aria-label="${b.category}">${s.emoji}</div>
+            <div class="card-title-group">
+              <div class="card-category ${s.text}">${b.category}</div>
+              <h2 class="card-name">${escHtml(b.name)}${b.chain ? '<span class="chain-badge">Chain</span>' : '<span class="local-badge">★ Local</span>'}</h2>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-desc">${escHtml(b.description)}</p>
+            <div class="card-details">
+              ${b.address ? `<div class="detail-row">${icons.address}<span>${
+                (() => {
+                  const mapUrl = b.maps_url || ('https://maps.google.com/?q=' + encodeURIComponent(b.address));
+                  return `<a href="${mapUrl}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;" title="Open in Google Maps">${escHtml(b.address)} <span style="font-size:0.8em;color:var(--brown)">📍</span></a>`;
+                })()
+              }</span></div>` : ''}
+              ${b.phone ? `<div class="detail-row">${icons.phone}<span><a href="tel:${b.phone.replace(/\D/g,'')}">${escHtml(b.phone)}</a></span></div>` : ''}
+              ${b.hours ? `<div class="detail-row">${icons.hours}<span>${escHtml(b.hours)}</span></div>` : ''}
+            </div>
+          </div>
+          ${(hasSocial || hasWebsite) ? `
+          <div class="card-footer">
+            <div class="social-links">
+              ${b.social && b.social.facebook ? `<a class="social-link" href="${b.social.facebook}" target="_blank" rel="noopener" aria-label="${escHtml(b.name)} on Facebook">${icons.fb}</a>` : ''}
+              ${b.social && b.social.instagram ? `<a class="social-link" href="${b.social.instagram}" target="_blank" rel="noopener" aria-label="${escHtml(b.name)} on Instagram">${icons.ig}</a>` : ''}
+            </div>
+            ${hasWebsite ? `<a class="website-btn" href="${b.website}" target="_blank" rel="noopener">Visit Website →</a>` : ''}
+          </div>` : ''}
+        </article>`;
+    }).join('');
+  }
+
+  function escHtml(str) {
+    return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  // Search
+  document.getElementById('search').addEventListener('input', e => {
+    searchQuery = e.target.value;
+    render();
+  });
+
+  // Filter tabs
+  document.getElementById('filters').addEventListener('click', e => {
+    const tag = e.target.closest('.tag');
+    if (!tag) return;
+
+    // Local Only toggle
+    if (tag.dataset.local) {
+      localOnly = !localOnly;
+      tag.classList.toggle('active', localOnly);
+      render();
+      return;
+    }
+
+    document.querySelectorAll('.tag:not([data-local])').forEach(t => t.classList.remove('active'));
+    tag.classList.add('active');
+    activeCategory = tag.dataset.cat;
+    render();
+  });
+
+  loadData();
+</script>
+</body>
+</html>
