@@ -17,6 +17,25 @@
     "slug": "101-corvette-paint-and-body-shop"
   },
   {
+    "name": "13 Broomsticks",
+    "category": "Retail & Shopping",
+    "address": "Macomb, IL 61455",
+    "phone": "(217) 506-1530",
+    "website": "",
+    "hours": "See Facebook for hours",
+    "description": "A home-based custom crafts and eclectic shop offering all natural handmade products from bath and body to cleaning products, home decor, bulk tea and herbs, jewelry and so much more.",
+    "chain": false,
+    "community_member": true,
+    "maps_url": "https://maps.google.com/?q=Macomb+IL+61455",
+    "slug": "13-broomsticks",
+    "social": {
+      "facebook": "https://www.facebook.com/share/1FSwc52VFR/",
+      "instagram": ""
+    },
+    "id": 115,
+    "logo": "/logos/13-broomsticks-logo.jpg"
+  },
+  {
     "id": 2,
     "name": "309 Marketplace",
     "category": "Retail & Shopping",
@@ -49,6 +68,23 @@
     },
     "maps_url": "",
     "slug": "a-kut-above"
+  },
+  {
+    "id": 107,
+    "name": "Ace Hardware",
+    "category": "Retail & Shopping",
+    "description": "Hardware store stocking household tools, garden supplies, home decor & more.",
+    "address": "West Side Lumber Company, 1301 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-4145",
+    "website": "https://www.acehardware.com/store-details/09555%3Futm_source%3Dgoogle%26utm_medium%3Dlocalstore%26utm_campaign%3D",
+    "hours": "Mon–Fri 7AM-6PM, Sat 8AM-5PM, Sun 11AM-3PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "ace-hardware"
   },
   {
     "id": 4,
@@ -221,6 +257,23 @@
     "slug": "cadys"
   },
   {
+    "id": 108,
+    "name": "Cato Fashions",
+    "category": "Retail & Shopping",
+    "description": "Chain with stylish apparel for women ranging from junior to plus sizes, along with accessories.",
+    "address": "1710 E Jackson, Macomb, IL 61455",
+    "phone": "(309) 836-3850",
+    "website": "https://www.catofashions.com/",
+    "hours": "Mon–Sat 10AM-9PM, Sun 11AM-7PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "cato-fashions"
+  },
+  {
     "id": 14,
     "name": "CBPB Popcorn Shop",
     "category": "Restaurants & Food",
@@ -321,6 +374,23 @@
     },
     "maps_url": "",
     "slug": "dads-place"
+  },
+  {
+    "id": 109,
+    "name": "Dairy Queen (Treat)",
+    "category": "Restaurants & Food",
+    "description": "Soft-serve ice cream & signature shakes top the menu at this classic burger & fries fast-food chain.",
+    "address": "936 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 833-4300",
+    "website": "https://www.dairyqueen.com/en-us/locations/il/macomb/936-w-jackson-st/11384/",
+    "hours": "Mon–Sun 5:30AM-10PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "dairy-queen-treat"
   },
   {
     "name": "Digger's College City Bowl",
@@ -459,6 +529,40 @@
     },
     "maps_url": "",
     "slug": "gelsosomos-pizzeria"
+  },
+  {
+    "id": 110,
+    "name": "Goodwill",
+    "category": "Retail & Shopping",
+    "description": "Long-standing nonprofit chain with a range of pre-owned clothing, furniture, housewares & more.",
+    "address": "1522 E Carroll St, Macomb, IL 61455",
+    "phone": "(309) 421-0595",
+    "website": "http://www.goodwillpeo.org/",
+    "hours": "Mon–Sat 9AM-9PM, Sun 11AM-7PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "goodwill"
+  },
+  {
+    "id": 111,
+    "name": "Great Clips",
+    "category": "Services",
+    "description": "Casual salon offering haircuts for adults & kids along with professional styling products for sale.",
+    "address": "1736 E Jackson Suite B, Macomb, IL 61455",
+    "phone": "(309) 295-8388",
+    "website": "https://salons.greatclips.com/us/il/macomb/1736-east-jackson-st",
+    "hours": "Mon–Fri 9AM-6PM, Sat 9AM-4PM, Sun Closed",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "great-clips"
   },
   {
     "id": 28,
@@ -630,6 +734,23 @@
     },
     "maps_url": "",
     "slug": "jbee-designs"
+  },
+  {
+    "id": 112,
+    "name": "Jimmy John's",
+    "category": "Restaurants & Food",
+    "description": "Counter-serve chain specializing in sub & club sandwiches, plus signature potato chips.",
+    "address": "821 W Jackson St, Macomb, IL 61455",
+    "phone": "(309) 836-6100",
+    "website": "https://locations.jimmyjohns.com/us/il/macomb",
+    "hours": "Mon–Thu 11AM-9PM, Fri–Sat 11AM-10PM, Sun 11AM-9PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "jimmy-johns"
   },
   {
     "id": 38,
@@ -872,6 +993,23 @@
     "slug": "maru-hibachi-sushi-ramen"
   },
   {
+    "id": 113,
+    "name": "Maurices",
+    "category": "Retail & Shopping",
+    "description": "Women's clothing chain for current fashions in a range of sizes, plus footwear & accessories.",
+    "address": "1690 E Jackson A, Macomb, IL 61455",
+    "phone": "(309) 837-2625",
+    "website": "https://locations.maurices.com/us/il/macomb/1690-east-jackson",
+    "hours": "Mon–Fri 10AM-5:30PM, Sat 10AM-4PM, Sun Closed",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "maurices"
+  },
+  {
     "id": 52,
     "name": "Michael's Hair Designers",
     "category": "Services",
@@ -1074,6 +1212,23 @@
     },
     "maps_url": "",
     "slug": "pawn-central"
+  },
+  {
+    "id": 114,
+    "name": "Pet Supplies Plus Macomb",
+    "category": "Retail & Shopping",
+    "description": "Chain carrying natural & U.S.-made pet supplies, plus services such as grooming & adoption.",
+    "address": "103B S Dudley St, Macomb, IL 61455",
+    "phone": "(309) 833-1111",
+    "website": "https://www.petsuppliesplus.com/store/il/macomb/4187-macomb/4187",
+    "hours": "Mon–Sat 9AM-8PM, Sun 10AM-6PM",
+    "chain": true,
+    "social": {
+      "facebook": "",
+      "instagram": ""
+    },
+    "maps_url": "",
+    "slug": "pet-supplies-plus-macomb"
   },
   {
     "id": 64,
@@ -1791,160 +1946,5 @@
     },
     "maps_url": "",
     "slug": "zs-breakfast-and-lunch"
-  },
-  {
-    "id": 107,
-    "name": "Ace Hardware",
-    "category": "Retail & Shopping",
-    "description": "Hardware store stocking household tools, garden supplies, home decor & more.",
-    "address": "West Side Lumber Company, 1301 W Jackson St, Macomb, IL 61455",
-    "phone": "(309) 833-4145",
-    "website": "https://www.acehardware.com/store-details/09555%3Futm_source%3Dgoogle%26utm_medium%3Dlocalstore%26utm_campaign%3D",
-    "hours": "Mon–Fri 7AM-6PM, Sat 8AM-5PM, Sun 11AM-3PM",
-    "chain": true,
-    "social": {
-      "facebook": "",
-      "instagram": ""
-    },
-    "maps_url": "",
-    "slug": "ace-hardware"
-  },
-  {
-    "id": 108,
-    "name": "Cato Fashions",
-    "category": "Retail & Shopping",
-    "description": "Chain with stylish apparel for women ranging from junior to plus sizes, along with accessories.",
-    "address": "1710 E Jackson, Macomb, IL 61455",
-    "phone": "(309) 836-3850",
-    "website": "https://www.catofashions.com/",
-    "hours": "Mon–Sat 10AM-9PM, Sun 11AM-7PM",
-    "chain": true,
-    "social": {
-      "facebook": "",
-      "instagram": ""
-    },
-    "maps_url": "",
-    "slug": "cato-fashions"
-  },
-  {
-    "id": 109,
-    "name": "Dairy Queen (Treat)",
-    "category": "Restaurants & Food",
-    "description": "Soft-serve ice cream & signature shakes top the menu at this classic burger & fries fast-food chain.",
-    "address": "936 W Jackson St, Macomb, IL 61455",
-    "phone": "(309) 833-4300",
-    "website": "https://www.dairyqueen.com/en-us/locations/il/macomb/936-w-jackson-st/11384/",
-    "hours": "Mon–Sun 5:30AM-10PM",
-    "chain": true,
-    "social": {
-      "facebook": "",
-      "instagram": ""
-    },
-    "maps_url": "",
-    "slug": "dairy-queen-treat"
-  },
-  {
-    "id": 110,
-    "name": "Goodwill",
-    "category": "Retail & Shopping",
-    "description": "Long-standing nonprofit chain with a range of pre-owned clothing, furniture, housewares & more.",
-    "address": "1522 E Carroll St, Macomb, IL 61455",
-    "phone": "(309) 421-0595",
-    "website": "http://www.goodwillpeo.org/",
-    "hours": "Mon–Sat 9AM-9PM, Sun 11AM-7PM",
-    "chain": true,
-    "social": {
-      "facebook": "",
-      "instagram": ""
-    },
-    "maps_url": "",
-    "slug": "goodwill"
-  },
-  {
-    "id": 111,
-    "name": "Great Clips",
-    "category": "Services",
-    "description": "Casual salon offering haircuts for adults & kids along with professional styling products for sale.",
-    "address": "1736 E Jackson Suite B, Macomb, IL 61455",
-    "phone": "(309) 295-8388",
-    "website": "https://salons.greatclips.com/us/il/macomb/1736-east-jackson-st",
-    "hours": "Mon–Fri 9AM-6PM, Sat 9AM-4PM, Sun Closed",
-    "chain": true,
-    "social": {
-      "facebook": "",
-      "instagram": ""
-    },
-    "maps_url": "",
-    "slug": "great-clips"
-  },
-  {
-    "id": 112,
-    "name": "Jimmy John's",
-    "category": "Restaurants & Food",
-    "description": "Counter-serve chain specializing in sub & club sandwiches, plus signature potato chips.",
-    "address": "821 W Jackson St, Macomb, IL 61455",
-    "phone": "(309) 836-6100",
-    "website": "https://locations.jimmyjohns.com/us/il/macomb",
-    "hours": "Mon–Thu 11AM-9PM, Fri–Sat 11AM-10PM, Sun 11AM-9PM",
-    "chain": true,
-    "social": {
-      "facebook": "",
-      "instagram": ""
-    },
-    "maps_url": "",
-    "slug": "jimmy-johns"
-  },
-  {
-    "id": 113,
-    "name": "Maurices",
-    "category": "Retail & Shopping",
-    "description": "Women's clothing chain for current fashions in a range of sizes, plus footwear & accessories.",
-    "address": "1690 E Jackson A, Macomb, IL 61455",
-    "phone": "(309) 837-2625",
-    "website": "https://locations.maurices.com/us/il/macomb/1690-east-jackson",
-    "hours": "Mon–Fri 10AM-5:30PM, Sat 10AM-4PM, Sun Closed",
-    "chain": true,
-    "social": {
-      "facebook": "",
-      "instagram": ""
-    },
-    "maps_url": "",
-    "slug": "maurices"
-  },
-  {
-    "id": 114,
-    "name": "Pet Supplies Plus Macomb",
-    "category": "Retail & Shopping",
-    "description": "Chain carrying natural & U.S.-made pet supplies, plus services such as grooming & adoption.",
-    "address": "103B S Dudley St, Macomb, IL 61455",
-    "phone": "(309) 833-1111",
-    "website": "https://www.petsuppliesplus.com/store/il/macomb/4187-macomb/4187",
-    "hours": "Mon–Sat 9AM-8PM, Sun 10AM-6PM",
-    "chain": true,
-    "social": {
-      "facebook": "",
-      "instagram": ""
-    },
-    "maps_url": "",
-    "slug": "pet-supplies-plus-macomb"
-  },
-  {
-    "name": "13 Broomsticks",
-    "category": "Retail & Shopping",
-    "address": "Macomb, IL 61455",
-    "phone": "(217) 506-1530",
-    "website": "",
-    "hours": "See Facebook for hours",
-    "description": "A home-based custom crafts and eclectic shop offering all natural handmade products from bath and body to cleaning products, home decor, bulk tea and herbs, jewelry and so much more.",
-    "chain": false,
-    "community_member": true,
-    "maps_url": "https://maps.google.com/?q=Macomb+IL+61455",
-    "slug": "13-broomsticks",
-    "social": {
-      "facebook": "https://www.facebook.com/share/1FSwc52VFR/",
-      "instagram": ""
-    },
-    "id": 115,
-    "logo": "/logos/13-broomsticks-logo.jpg"
   }
 ]
